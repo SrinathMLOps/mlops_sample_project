@@ -1,0 +1,12 @@
+experiment_name: mlops-sample
+model_name: synthetic-clf
+target_col: target
+test_size: 0.2
+random_state: 42
+log_production_stage: true
+
+model:
+  type: logistic_regression
+  params:
+    C: 1.0
+    max_iter: 500
