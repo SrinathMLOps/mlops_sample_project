@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual envs
+.venv/
+env/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+
+# MLflow local store & DB
+mlruns/
+mlruns.db
+
+# Data & reports (optional; keep if you want them public)
+data/
+reports/
+
+# Airflow local state
+airflow/logs/
+airflow/*.db
+
+# Build artifacts
+artifacts/
